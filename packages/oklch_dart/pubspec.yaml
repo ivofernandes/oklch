@@ -1,7 +1,7 @@
 name: oklch_dart
 description: Dart-only implementation of OKLCH color space
 version: 1.1.0
-homepage: https://incaview.com
+homepage: https://turingdeal.com
 repository: https://github.com/ivofernandes/oklch
 
 environment:
